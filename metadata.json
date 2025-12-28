@@ -1,0 +1,5 @@
+{
+  "name": "ARC COMPANION",
+  "description": "An unofficial tactical companion for Arc Raiders, providing quest tracking, blueprint management, recycling guides, and a raider directory.",
+  "requestFramePermissions": []
+}
